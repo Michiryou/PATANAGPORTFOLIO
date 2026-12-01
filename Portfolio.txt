@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>PORTFOLIO WEBSITE</title>
+</head>
+<body>
+	<img src="pogidaw.jpeg" alt="" width="" height="">
+
+	<h1>Micho Andrew Patañag</h1>
+
+	<p>Age: 20</p>
+	<hr>
+
+	<h2>HOBBIES</h2>
+	<ul>
+	  <li>Playing games</li>
+          <li>listening to music</li>
+	  <li>Studying</li>
+	</ul>
+
+<a href="mailto:andrewlewdwig@gmail.com">Send an email</a>
+<br><br>
+
+<form>
+<label for="name">Name: </label><br><br>
+<input type="text" id="name" autofocus><br><br>
+
+<label for="email">Email: </label><br><br>
+<input type="Email" id="email"><br><br>
+
+<label for="message">Message: </label><br><br>
+<textarea 
+    id="Message" 
+    name="Message" 
+    rows="5" 
+    cols="40" 
+    placeholder="Write your message here..."
+    maxlength="500"
+    required></textarea>><br><br>
+
+<input type="submit" value="Login">
+
+
+</body>
+</html>
